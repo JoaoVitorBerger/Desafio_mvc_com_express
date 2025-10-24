@@ -11,9 +11,8 @@ router.get('/homeInscricao', controler.renderHomeInscricao)
 router.get('/homeSobreCursos', controler.renderHomeSobreCursos)
 router.get('/homeSobreAlunos', controler.renderHomeSobreAlunos)
 
-
 router.get('/inscricao/aluno/:registroAluno', controler.exibirInfoAluno)
-router.get('/inscricao/curso/:codigoCurso', controler.exibirInfoCurso)
+router.get('/inscricao/curso/:codigoCurso', controler.exibirInfoCursoAluno)
 
 router.post('/aluno/create', controler.createAluno)
 router.post('/curso/create', controler.createCourse)
