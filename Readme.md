@@ -39,3 +39,9 @@ O projeto tem como objetivo a implementação de uma solução de registros para
 | POST | /inscricao/ | Faz uma nova inscrição | `{"registroAluno": "c9540bdc-b566-4373-8868-e9d99ad06b2c","registroCurso": "f763498a-687b-4496-838f-6ac451d205ab"}` | `{"registroAluno": "c9540bdc-b566-4373-8868-e9d99ad06b2c","registroCurso": "f763498a-687b-4496-838f-6ac451d205ab","dataInscricao": "2024-11-22T00:02:09.711+00:00"}` |
 | GET | /inscricao/aluno/{REGISTRO_ALUNO} | Faz a busca de cursos do qual um aluno possui registro | `Nenhum` | `[{"curso": "JOGO POSICIONAL","dataInscricao": "2024-11-22T00:02:09.711+00:00"}]` |
 | GET | /inscricao/curso/{REGISTRO_CURSO} | Faz a busca de alunos registrados em um curso | `Nenhum` | `[{"nomeAluno": "Henry Townshend","registroAcademico": "2775581d-b868-4280-be65-e76ea1d313d5","dataInscricao": "2024-11-21T23:58:52.904+00:00"},{"nomeAluno": "Anatoly Karpov","registroAcademico": "c9540bdc-b566-4373-8868-e9d99ad06b2c","dataInscricao": "2024-11-22T00:02:09.711+00:00"}]` |
+
+
+
+
+![Diagrama_UML](https://github.com/user-attachments/assets/93544459-d4c4-4b5e-9a29-ba2b244c30aa)
+
